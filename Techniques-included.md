@@ -1,4 +1,4 @@
-In this package, we have the following programs:
+In this package, we have the following techniques:
 
 ##### Restricted Boltzmann Machines
 
