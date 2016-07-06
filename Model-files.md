@@ -1,0 +1,1 @@
+This document aims at explaining the model file used for each deep learning technique. Let's get started!
