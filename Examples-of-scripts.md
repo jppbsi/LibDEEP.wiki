@@ -1,0 +1,1 @@
+The LibDEEP package contains a directory **LibDEEP/examples**, in which you can find some useful examples to work with our deep learning techniques. To run a simple example, type:
