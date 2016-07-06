@@ -1,4 +1,4 @@
-The original dataset and its parts training, evaluation and test sets
+The original dataset and its parts training and test sets
 must be in the following BINARY file format:
 
 \<# of samples\> \<# of labels\> \<# of features\><br>
