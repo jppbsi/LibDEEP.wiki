@@ -1,3 +1,17 @@
+As LibDEEP uses the same format as LibOPF datasets, the LibOPF package contains a directory **LibOPF/tools**, in which you can find some useful tools.
+
+* **txt2opf:** a program to convert OPF files written in ASCII format to binary format.
+
+* **opf2txt:** a program to convert OPF files written in binary format to ASCII format.
+
+* **opf_check:** a program to check whether a file is in the OPF required format.
+
+* **opf2svm:** a program to convert binary OPF files to LibSVM format.
+
+* **svm2opf:** a program to convert LibSVM files to binary OPF format.
+
+---
+
 The original dataset and its parts training and test sets
 must be in the following BINARY file format:
 
