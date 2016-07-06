@@ -14,7 +14,7 @@ must be in the following BINARY file format:
 
 \<n-1\> \<label\> \<feature 1 from element n-1\> \<feature 2 from element n-1\> ... 
 
-The first number of each line, \<0\>, \<1\>, ... \<n-1\>, is a sample identifier \(for n samples in the dataset\), which is used in the case of precomputed distances. However, the identifier must be specified anyway. For unlabeled datasets, please use label 0 for all samples \(unsupervised OPF\).
+The first number of each line, \<0\>, \<1\>, ... \<n-1\>, is a sample identifier \(for n samples in the dataset\), which is used in the case of precomputed distances. However, the identifier must be specified anyway. For unlabeled datasets, please use label 0 for all samples \(image reconstruction\).
 
 **Example:** Suppose that you have a dataset with 5 samples, distributed into 3 classes, with 2 elements from label 1, 2 elements from label 2 and 1 element from label 3. Each sample is represented by a feature vector of size 2. So, the OPF file format should look like as below:
 
