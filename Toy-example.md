@@ -1,1 +1,0 @@
-LibDEEP is pretty easy to get started. In short, what you need to do is just to pick an deep learning technique, find a dataset and have fun! Here, we show you a step-by-step tutorial to accomplish your mission. 
