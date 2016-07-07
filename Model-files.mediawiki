@@ -1,0 +1,13 @@
+This document aims at explaining the model file used for each deep learning technique. Let's get started!
+
+<ol>
+<li>'''Restricted Boltzmann Machines (RBM)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+100 0.1 0.1 0.00001 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0.1 0.9 #<minimum learning rate> <maximum learning rate>
+1 1 #<hidden units dropout rate> <visible units dropout rate> | 1 for standard RBM
+</source>
+The first line contains four parameters: number of hidden units, learning rate, weight decay and momentum. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
+<br><br>The next line configures RBM minimum and maximum learning rate.
+<br><br>Finally, the last line stands for the usage of dropout, both on hidden and visible units. 1 stands for a standard RBM, without dropout. For instance, if we use 0.2 as the dropout rate, it will stand for a network with 80% of dropout, as 0 consists in deactivating all the units on the referred layer.<br><br>
+</ol>
