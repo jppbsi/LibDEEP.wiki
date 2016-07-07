@@ -10,4 +10,29 @@ This document aims at explaining the model file used for each deep learning tech
 The first line contains four parameters: number of hidden units, learning rate, weight decay and momentum. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
 <br><br>The next line configures RBM minimum and maximum learning rate.
 <br><br>Finally, the last line stands for the usage of dropout, both on hidden and visible units. 1 stands for a standard RBM, without dropout. For instance, if we use 0.2 as the dropout rate, it will stand for a network with 80% of dropout, as 0 consists in deactivating all the units on the referred layer.<br><br>
+<li>'''Deep Boltzmann Machines (DBM)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+500 0.1 0.1 0.00001 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0.1 0.9 #<minimum learning rate> <maximum learning rate>
+500 0.1 0.1 0.00001 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0.1 0.9 #<minimum learning rate> <maximum learning rate>
+</source>
+Considering RBM model file, it only differs that DBM takes into account a different number of parameters, as it is composed by <i>n</i> layers. Therefore, for a DBM with 2 layers the model shall be the one mentioned above.<br><br>
+
+If there is a need in adding more layers, you just need to copy and paste the first two lines from the model. Hence, for example, a DBM with 5 layers will have a model file with 10 lines.<br><br>
+<li>'''Deep Belief Networks (DBN)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0 0.1 #<minimum learning rate> <maximum learning rate>
+1 1 #<hidden units dropout rate> <visible units dropout rate> | 1 for standard DBN
+100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0 0.1 #<minimum learning rate> <maximum learning rate>
+1 1 #<hidden units dropout rate> <visible units dropout rate> | 1 for standard DBN
+500 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0 0.1 #<minimum learning rate> <maximum learning rate>
+1 1 #<hidden units dropout rate> <visible units dropout rate> | 1 for standard DBN
+</source>
+The very same approach can be seen for DBN. The only difference is that you need to copy the first three lines from the model file, as DBN is implemented with or without dropout regularization.<br><br>
+
+The model above stands for a DBN with three layers.<br><br>
 </ol>
