@@ -13,6 +13,7 @@ In this package, we have the following techniques:
 
 ##### Deep Belief Networks
 * Standard DBNs
+* Temperature-based DBNs
 * Dropout DBNs
 * Dropconnect DBNs
 
