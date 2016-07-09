@@ -29,4 +29,4 @@ In this package, we have the following techniques:
 ##### Principal Component Analysis
 * Standard PCA
 
-Please refer to the 'Examples of scripts' section in order to learn how to work with them.
+Please refer to 'Examples of scripts' section in order to learn how to work with them.
