@@ -1,2 +1,2 @@
-1. Remove GSL dependency
+1. Optimize math functions
 2. Remove LibOPF dependency
