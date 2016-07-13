@@ -170,3 +170,46 @@ P7: batch size<br>
 P8: number of iterations for Contrastive Divergence<br>
 P9: training method (1 - CD | 2 - PCD | 3 - FPCD)<br>
 P10: number of DBN layers<br>
+
+---
+
+##### EPNN.c Usage
+
+Usage: <code>EPNN \<P1\> \<P2\> \<P3\> -s -r -k -l</code>
+
+P1: training dataset in the OPF file format<br>
+P2: evaluating dataset in the OPF file format \(only required in learning phase\)<br>
+P3: testing dataset in the OPF file format<br>
+-s: sigma value<br>
+-r: radius value<br>
+-k: k maximum degree for the knn graph<br>
+-l: learning best parameters (for grid-search set 1)<br>
+
+---
+
+##### Linear_Regression.c Usage
+
+Usage: <code>Linear_Regression \<P1\> \<P2\></code>
+
+P1: training dataset in the OPF file format<br>
+P2: learning rate<br>
+
+---
+
+##### Logistic_Regression.c Usage
+
+Usage: <code>Logistic_Regression \<P1\> \<P2\> \<P3\></code>
+
+P1: training dataset in the OPF file format<br>
+P2: testing dataset in the OPF file format<br>
+P3: learning rate<br>
+
+---
+
+##### PCA.c Usage
+
+Usage: <code>PCA \<P1\> \<P2\> \<P3\></code>
+
+P1: input file in the OPF file format<br>
+P2: output file<br>
+P3: percentage of the final number of dimensions<br>
