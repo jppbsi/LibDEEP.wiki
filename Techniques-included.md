@@ -2,10 +2,14 @@ In this package, we have the following techniques:
 
 ##### Restricted Boltzmann Machines
 * Standard RBMs
+* Gaussian RBMs
 * Dropout RBMs
+* Dropout Gaussian RBMs
 * Dropconnect RBMs
 * Discriminative RBMs
+* Dropout Discriminative RBMs
 * Gaussian Discriminative RBMs
+* Dropout Gaussian Discriminative RBMs
 
 ##### Deep Boltzmann Machines
 * Standard DBMs
