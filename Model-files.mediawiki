@@ -8,6 +8,7 @@ This document aims at explaining the model file used for each deep learning tech
 </source>
 The first line contains four parameters: number of hidden units, learning rate, weight decay and momentum. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
 <br><br>The next line configures RBM minimum and maximum learning rate.<br><br>
+The same model file can be seen for Gaussian RBMs.<br><br>
 <li>'''Dropout Restricted Boltzmann Machines (Dropout RBM)'''. Suppose we have the following model file:</li>
 <source lang="c" line>
 100 0.1 0.1 0.00001 #<number of hidden units> <learning rate> <weight decay> <momentum>
@@ -15,6 +16,7 @@ The first line contains four parameters: number of hidden units, learning rate, 
 1 1 #<hidden units dropout rate> <visible units dropout rate>
 </source>
 Considered the approach mentioned above (RBM), the difference only takes place on the last line, where it stands for the usage of dropout, both on hidden and visible units. 1 stands for a standard RBM, without dropout. For instance, if we use 0.2 as the dropout rate, it will stand for a network with 80% of dropout, as 0 consists in deactivating all the units on the referred layer.<br><br>
+The same model file can be seen for Dropout Gaussian RBMs, Dropout DRBMs and Dropout Gaussian DRBMs.<br><br>
 <li>'''Dropconnect Restricted Boltzmann Machines (Dropconnect RBM)'''. Suppose we have the following model file:</li>
 <source lang="c" line>
 100 0.1 0.1 0.00001 #<number of hidden units> <learning rate> <weight decay> <momentum>
