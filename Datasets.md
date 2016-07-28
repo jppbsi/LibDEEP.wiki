@@ -4,5 +4,5 @@ Currently, we have the following datasets modelled to our OPF file format:
 
 * Remote Sensing: http://www2.fc.unesp.br/~papa/recogna/remote_sensing.html
 
-Please, remember to cite the appropriate references when using a specific dataset. Also, if it is desired, there is a opf2svm tool in LibOPF which is able to convert an OPF dataset to a SVM-format dataset.
+Please, remember to cite the appropriate references when using a specific dataset. Also, if it is desired, there is a opf2svm tool in LibOPF which is able to convert an OPF dataset to a SVM format dataset.
 
