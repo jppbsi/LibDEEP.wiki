@@ -231,15 +231,14 @@ P10: number of DBN layers<br>
 
 ##### EPNN.c Usage
 
-Usage: <code>EPNN \<P1\> \<P2\> \<P3\> -s -r -k -l</code>
+Usage: <code>EPNN \<P1\> \<P2\> \<P3\> \<P4\> \<P5\> \<P6\></code>
 
 P1: training dataset in the OPF file format<br>
 P2: evaluating dataset in the OPF file format \(only required in learning phase\)<br>
 P3: testing dataset in the OPF file format<br>
--s: sigma value<br>
--r: radius value<br>
--k: k maximum degree for the knn graph<br>
--l: learning best parameters (for grid-search set 1)<br>
+P4: output results file name<br>
+P5: input parameters file name<br>
+P6: best parameters output file name<br>
 
 ---
 
