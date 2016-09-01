@@ -82,4 +82,10 @@ Now, a DBN with dropout regularization will need an extra line for each layer co
 0.8 #<dropconnect mask rate>
 </source>
 Finally, a Dropconnect DBN will need an extra line for each layer containing the dropconnect mask rate.<br><br>
+<li>'''Enhanced Probabilistic Neural Network (EPNN)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+10 1 0.5 0 # <kmax | 0 for number of labels in training set> <sigma> <radius | greater than 0 for Hyper-Sphere use in EPNN> <learning best parameters | 0 for no-optimization | 1 for grid-search | 2 for grid-search and train/eval sets merging>
+</source>
+The <i>kmax</i> stands for the maximum degree for the knn graph, while <i>sigma</i> is the spread of the Gaussian function and <i>radius</i> needs to be set <i>r<\i> > 0 to use Hyper-Sphere in Enhanced Probabilistic Neural Network and <i>r<\i> = 0 for only Probabilistic Neural Network.<br><br>
+Finally, the <i>learning best parameters<\i> stands for the desired type of optimization activity. 0 for no-optimization, 1 for a grid-search optimization and 2 for grid-search with training/evaluaiton sets merging.<br><br>
 </ol>
