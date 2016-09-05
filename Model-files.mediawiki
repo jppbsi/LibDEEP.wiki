@@ -13,9 +13,9 @@ The same model file can be seen for Gaussian RBMs.<br><br>
 <source lang="c" line>
 100 0.1 0.1 0.00001 #<number of hidden units> <learning rate> <weight decay> <momentum>
 0.1 0.9 #<minimum learning rate> <maximum learning rate>
-1 1 #<hidden units dropout rate> <visible units dropout rate>
+1 #<hidden units dropout rate>
 </source>
-Considered the approach mentioned above (RBM), the difference only takes place on the last line, where it stands for the usage of dropout, both on hidden and visible units. 1 stands for a standard RBM, without dropout. For instance, if we use 0.2 as the dropout rate, it will stand for a network with 80% of dropout, as 0 consists in deactivating all the units on the referred layer.<br><br>
+Considered the approach mentioned above (RBM), the difference only takes place on the last line, where it stands for the usage of dropout. 1 stands for a standard RBM, without dropout. For instance, if we use 0.2 as the dropout rate, it will stand for a network with 80% of dropout, as 0 consists in deactivating all the units on the referred layer.<br><br>
 The same model file can be seen for Dropout Gaussian RBMs, Dropout DRBMs and Dropout Gaussian DRBMs.<br><br>
 <li>'''Dropconnect Restricted Boltzmann Machines (Dropconnect RBM)'''. Suppose we have the following model file:</li>
 <source lang="c" line>
@@ -60,13 +60,13 @@ The very same approach can be seen for DBN. For instance, the model above stands
 <source lang="c" line>
 100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
 0 0.1 #<minimum learning rate> <maximum learning rate>
-1 1 #<hidden units dropout rate> <visible units dropout rate>
+1 #<hidden units dropout rate>
 100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
 0 0.1 #<minimum learning rate> <maximum learning rate>
-1 1 #<hidden units dropout rate> <visible units dropout rate>
+1 #<hidden units dropout rate>
 500 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
 0 0.1 #<minimum learning rate> <maximum learning rate>
-1 1 #<hidden units dropout rate> <visible units dropout rate>
+1 #<hidden units dropout rate>
 </source>
 Now, a DBN with dropout regularization will need an extra line for each layer containing both hidden and visible units dropout rate.<br><br>
 <li>'''Dropconnect Deep Belief Networks (Dropconnect DBN)'''. Suppose we have the following model file:</li>
