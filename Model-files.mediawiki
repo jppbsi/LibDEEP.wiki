@@ -46,6 +46,19 @@ The same model file can be seen for Gaussian DRBMs and Bernoulli DRBMs.<br><br>
 </source>
 Considering RBM model file, it only differs that DBM takes into account a different number of parameters, as it is composed by <i>n</i> layers. Therefore, for a DBM with 2 layers the model shall be the one mentioned above.<br><br>
 If there is a need in adding more layers, you just need to copy and paste the first two lines from the model. Hence, for example, a DBM with 5 layers will have a model file with 10 lines. Note that this model file can also be used for TDBM (Temperature-based Deep Boltzmann Machines).<br><br>
+<li>'''Dropout Deep Boltzmann Machines (Dropout DBM)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0 0.1 #<minimum learning rate> <maximum learning rate>
+1 #<hidden units dropout rate>
+100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0 0.1 #<minimum learning rate> <maximum learning rate>
+1 #<hidden units dropout rate>
+500 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0 0.1 #<minimum learning rate> <maximum learning rate>
+1 #<hidden units dropout rate>
+</source>
+Now, a DBM with dropout regularization will need an extra line for each layer containing hidden units dropout rate.<br><br>
 <li>'''Deep Belief Networks (DBN)'''. Suppose we have the following model file:</li>
 <source lang="c" line>
 100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
@@ -68,7 +81,7 @@ The very same approach can be seen for DBN. For instance, the model above stands
 0 0.1 #<minimum learning rate> <maximum learning rate>
 1 #<hidden units dropout rate>
 </source>
-Now, a DBN with dropout regularization will need an extra line for each layer containing both hidden and visible units dropout rate.<br><br>
+Now, a DBN with dropout regularization will need an extra line for each layer containing hidden units dropout rate.<br><br>
 <li>'''Dropconnect Deep Belief Networks (Dropconnect DBN)'''. Suppose we have the following model file:</li>
 <source lang="c" line>
 100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
