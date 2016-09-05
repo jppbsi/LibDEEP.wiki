@@ -13,6 +13,7 @@ In this package, we have the following techniques:
 
 ##### Deep Boltzmann Machines
 * Standard DBMs
+* Dropout DBMs
 * Temperature-based DBMs
 
 ##### Deep Belief Networks
