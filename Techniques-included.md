@@ -34,4 +34,7 @@ In this package, we have the following techniques:
 ##### Principal Component Analysis
 * Standard PCA
 
+##### Artificial Neural Networks
+* Standard ANN with OPF or K-Means clustering
+
 Please refer to 'Examples of scripts' section in order to learn how to work with them.
