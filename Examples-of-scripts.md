@@ -284,3 +284,14 @@ Usage: <code>PCA \<P1\> \<P2\> \<P3\></code>
 P1: input file in the OPF file format<br>
 P2: output file<br>
 P3: percentage of the final number of dimensions<br>
+
+---
+
+##### ANN-RBF.c Usage
+
+Usage: <code>ANN-RBF \<P1\> \<P2\> \<P3\> \<P4\></code>
+
+P1: training dataset in the OPF file format<br>
+P2: testing dataset in the OPF file format<br>
+P3: 1 for OPF clustering or 2 for K-Means clustering<br>
+P4: kmax value for OPF or number of clusters (k) for K-Means<br>
