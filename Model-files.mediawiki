@@ -59,6 +59,19 @@ If there is a need in adding more layers, you just need to copy and paste the fi
 1 #<hidden units dropout rate>
 </source>
 Now, a DBM with dropout regularization will need an extra line for each layer containing hidden units dropout rate.<br><br>
+<li>'''Dropconnect Deep Boltzmann Machines (Dropconnect DBM)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0 0.1 #<minimum learning rate> <maximum learning rate>
+0.5 #<dropconnect mask rate>
+100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0 0.1 #<minimum learning rate> <maximum learning rate>
+0.5 #<dropconnect mask rate>
+500 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
+0 0.1 #<minimum learning rate> <maximum learning rate>
+0.8 #<dropconnect mask rate>
+</source>
+Finally, a Dropconnect DBM will need an extra line for each layer containing the dropconnect mask rate.<br><br>
 <li>'''Deep Belief Networks (DBN)'''. Suppose we have the following model file:</li>
 <source lang="c" line>
 100 0.1 0.0002 0.5 #<number of hidden units> <learning rate> <weight decay> <momentum>
